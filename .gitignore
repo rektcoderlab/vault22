@@ -1,0 +1,86 @@
+# Anchor
+.anchor
+.DS_Store
+target
+**/*.rs.bk
+node_modules
+test-ledger
+.yarn
+
+# Solana
+test-ledger/
+.anchor/
+
+# Rust
+**/target/
+**/*.rs.bk
+Cargo.lock
+
+# IDL and Types (uncomment if you want to gitignore generated files)
+# target/idl/
+# target/types/
+
+# Node
+node_modules/
+package-lock.json
+yarn.lock
+yarn-error.log
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+*.so
+*.dylib
+*.dll
+
+# Keys (IMPORTANT: Never commit private keys!)
+*.key
+*-keypair.json
+id.json
+test-validator-keypair.json
+
+# Solana CLI
+.config/solana/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
